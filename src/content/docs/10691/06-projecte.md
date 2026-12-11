@@ -28,6 +28,12 @@ Les fases: analitzar el context (observació, sociograma de Moreno, qüestionari
 
 Si el projecte millora alguna cosa per a algú de fora de l’aula i, alhora, ensenya un contingut curricular, és aprenentatge servei. Si el projecte canvia una dinàmica del grup-classe a partir d’un diagnòstic, és intervenció. Un text que només descriu activitats boniques, sense necessitat, sense indicador i sense fase de comprovació, no és ni una cosa ni l’altra.
 
+## Què mostren els projectes premiats
+
+El número 44 de la revista CONVIVES (octubre de 2026) recull experiències dels Premis Aprenentatge-Servei 2025. No cal memoritzar centres ni autories. El que serveix per al treball és el patró. L’editorial cita Nieves Tapia en una frase que resumeix el número: la solidaritat dona sentit a l’aprenentatge, i l’aprenentatge servei fa més significativa l’acció solidària. Els projectes que s’hi presenten lliguen un saber curricular amb una necessitat de l’entorn: sostenibilitat i benestar, vincle entre generacions, inclusió, arrelament, migració. L’article d’obertura fa servir la sequoia com a imatge: el que es veu (l’activitat, el producte) se sosté en una trama menys visible d’aliances, sabers i relacions. Un treball de l’assignatura que només descriu la sortida o el taller, sense el soci, sense la necessitat i sense la reflexió, ensenya la capçada i amaga l’arrel.
+
+La revista insisteix, a més, que educar en aquesta clau és aprendre a participar i a tenir cura, de les persones i de l’entorn. Això encaixa amb les cinc condicions de Puig i els altres: si falla el protagonisme de l’alumnat o la reflexió, el premi aliè no es pot copiar com a plantilla.
+
 ## Definicions
 
 **Aprenentatge servei.** Projecte en què el servei a una necessitat real i l’aprenentatge curricular són inseparables.

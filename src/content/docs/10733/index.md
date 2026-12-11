@@ -32,9 +32,10 @@ L’ús d’IA és moderat i només amb permís previ, declarant eina, finalitat
 
 ## Què està obert
 
-Al Moodle de finals d’octubre només l’**UT1** (estructura i organització de l’FP) estava oberta. Les UT2 a UT5 estaven tancades. La guia no les numera amb aquests noms: descriu blocs (currículum, programació, unitat, interdisciplinarietat, diversitat). Fins que no s’obrin, aquells blocs no tenen material de sessió.
+Al Moodle de finals d’octubre només l’**UT1** (estructura i organització de l’FP) estava oberta. El material posterior afegeix la lectura de les qualificacions professionals i el procediment d’acreditació, que són la base per programar, i no encara el dossier de les unitats de disseny. La guia no numera aquests blocs amb els noms UT2 a UT5: descriu currículum, programació, unitat, interdisciplinarietat i diversitat. L’activitat 3 de l’UT1 (recerca sobre un cicle formatiu) venç el **21 de desembre de 2026 a les 23:59**.
 
 1. [UT1. Estructura de l’FP](/10733/01-estructura-fp/)
 2. [Grau bàsic, mitjà i superior](/10733/02-graus/)
 3. [Orientació i accés](/10733/03-orientacio/)
-4. [UT2 a UT5, encara tancades](/10733/04-unitats-pendents/)
+4. [UT2 a UT5, de programació, encara sense dossier](/10733/04-unitats-pendents/)
+5. [Qualificacions professionals i acreditació](/10733/05-qualificacions-acreditacio/)

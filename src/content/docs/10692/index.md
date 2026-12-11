@@ -29,11 +29,11 @@ Cal el **75 % d’assistència** (el material de la primera sessió parla de cin
 | Participació en microtasques de grup | 20 % | No | — |
 | Treball individual d’observació al centre, amb la guia d’inclusió | 40 % | Sí | 5 |
 
-El límit del treball individual que es va dir a classe és el **17 de desembre de 2026**, poc després de tancar les sessions. La recuperació s’orienta al **16 de febrer**. Cap element és millorable. Qui no fa pràctiques té una activitat substitutòria del 40 %: llegir l’*Index for Inclusion* de Booth i Ainscow, dialogar-lo amb Molina (2018) i respondre cinc qüestions sobre les dimensions de cultura, polítiques i pràctiques, amb un mapa o infografia.
+El límit del treball individual, al calendari actualitzat, és el **20 de desembre de 2026 a les 23:59**. La recuperació s’orienta al **16 de febrer**. Cap element és millorable. Qui no fa pràctiques té una activitat substitutòria del 40 %: llegir l’*Index for Inclusion* de Booth i Ainscow, dialogar-lo amb Molina (2018) i respondre cinc qüestions sobre les dimensions de cultura, polítiques i pràctiques, amb un mapa o infografia.
 
 La guia admet un ús moderat d’IA només amb permís previ i declarant eina, finalitat i fragment. L’ús no declarat es tracta com a falta d’integritat: l’element queda en 0 i perd la condició de recuperable.
 
-Les sessions fetes són quatre (8, 15, 22 i 29 d’octubre). El cronograma de la primera classe també marcava el 5 i el 26 de novembre; el 5 de novembre cau dins les pràctiques. Convé confirmar a l’Aula Digital si aquelles dues dates es mantenen.
+Les sessions amb material arriben fins al 26 de novembre. El 5 de novembre, dins el període de pràctiques, hi ha igualment presentació: mesures addicionals i intensives, i el PEP. El 26 de novembre es tanquen el disseny universal, el vincle, la codocència i la cooperació.
 
 ## Sessions
 
@@ -41,6 +41,8 @@ Les sessions fetes són quatre (8, 15, 22 i 29 d’octubre). El cronograma de la
 2. [15 d’octubre. Òrgans i treball en equip](/10692/02-sessio-15-octubre/)
 3. [22 d’octubre. De la integració a la inclusió](/10692/03-sessio-22-octubre/)
 4. [29 d’octubre. Pla d’atenció a la diversitat i suports](/10692/04-sessio-29-octubre/)
+5. [5 de novembre. Mesures addicionals, intensives i PEP](/10692/05-sessio-5-novembre/)
+6. [26 de novembre. DUA, vincle, codocència i cooperació](/10692/06-sessio-26-novembre/)
 
 ## Bibliografia de capçalera
 
