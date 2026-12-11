@@ -45,7 +45,7 @@ Són espais d’informació que no es repeteixen a les assignatures.
 
 1. **9 d’octubre de 2026**: presentació del màster i de les pràctiques. [Apunts](/master/jornada-transversal-1/).
 2. **6 de novembre, 17–19 h** (Menorca i Eivissa; a Mallorca va ser el 30 d’octubre): biblioteca i intel·ligència artificial.
-3. **18 de desembre** (Eivissa i Menorca; l’11 a Mallorca): treball de fi de màster.
+3. **18 de desembre** (Eivissa i Menorca; l’11 a Mallorca): treball de fi de màster. La guia del curs ja es pot estudiar als [apunts del TFM](/master/tfm/).
 4. **2 de març**: «I ara què?».
 
-El treball de fi de màster encara no té materials propis més enllà del que es va explicar a la primera jornada. El resum és a la pàgina de la [jornada](/master/jornada-transversal-1/) i les dates, al [calendari](/calendari/).
+La jornada del 6 de novembre, de biblioteca i intel·ligència artificial, té ara una [nota de cerca documental](/master/cerca-informacio/). El resum institucional continua a la [primera jornada](/master/jornada-transversal-1/). Les dates de lliurament i defensa són al [calendari](/calendari/) i a la pàgina del TFM.

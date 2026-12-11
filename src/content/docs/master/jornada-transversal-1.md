@@ -31,7 +31,7 @@ Compaginar feina i família és una dificultat reconeguda, però no obre per si 
 
 És un treball inèdit, original i individual: una proposta educativa que ha de connectar el bloc genèric, el bloc específic i l’experiència de pràctiques. El dirigeix un tutor. No es pot defensar fins que s’han superat els crèdits d’aquests blocs i les pràctiques.
 
-Al novembre es demanen preferències de tutor i de línia. Al desembre s’assignen els tutors, amb prioritat segons la nota mitjana de l’expedient. Hi ha tres finestres de defensa (març per a continuació, juny-juliol i setembre). Les dates exactes són al [calendari](/calendari/). A finals d’octubre de 2026 encara no hi havia materials específics del TFM a l’espai del màster: la jornada 3, al desembre, és l’espai previst per explicar-lo.
+Al novembre es demanen preferències de tutor i de línia. Al desembre s’assignen els tutors, amb prioritat segons la nota mitjana de l’expedient. Hi ha tres finestres de defensa (març per a continuació, juny-juliol i setembre). Les dates i l’estructura de la memòria són a la [guia del TFM](/master/tfm/). La jornada 3, el 18 de desembre a Menorca, és l’espai per explicar el procés. La cerca de fonts es prepara amb la [sessió de biblioteca](/master/cerca-informacio/).
 
 ## Conceptes
 

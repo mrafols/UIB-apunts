@@ -39,12 +39,12 @@ Els blocs enunciats a la sessió 1 són: educació formal, no formal i informal,
 
 L’assistència mínima anunciada és del **80 %**. Una activitat avaluable no feta i no justificada puntua 0. Es valora l’ortografia, la citació i l’absència de plagi. Qui no està matriculat de pràctiques té una activitat alternativa a l’observació del centre.
 
-La càrrega orientativa és de 18 hores presencials i 57 de no presencials.
+La càrrega orientativa és de 18 hores presencials i 57 de no presencials. L’activitat 2 definitiva venç l’**11 de desembre de 2026 a les 00:00**. Al calendari hi consta també una entrada provisional del 7 de desembre a les 21 h.
 
 ## Calendari de sessions (anunci de la sessió 1)
 
-Les sessions es van anunciar els dilluns a les 17:10 h: 13, 19 i 26 d’octubre; 2, 23 i 30 de novembre; 7, 14 i 21 de desembre. L’activitat 1A quedava lligada al 19 d’octubre, l’1B al 26, l’activitat 2 al 7 de desembre i la síntesi final al 21 de desembre. La sessió del 19 d’octubre es va suspendre i es va reprogramar el **2 de novembre**. Les tasques de l’organigrama inicial i d’«El vaixell» consten com a lliurades; «El vaixell» vencia el 2 de novembre a les 17 h.
+Les sessions es van anunciar els dilluns a les 17:10 h: 13, 19 i 26 d’octubre; 2, 23 i 30 de novembre; 7, 14 i 21 de desembre. L’activitat 1A quedava lligada al 19 d’octubre, l’1B al 26, l’activitat 2 s’havia anunciat per al 7 de desembre (al calendari, la data definitiva és l’11 a les 00:00) i la síntesi final al 21 de desembre. La sessió del 19 d’octubre es va suspendre i es va reprogramar el **2 de novembre**. Les tasques de l’organigrama inicial i d’«El vaixell» consten com a lliurades; «El vaixell» vencia el 2 de novembre a les 17 h.
 
 ## On és el material
 
-Hi ha apunts de la [sessió 1](/10693/01-sessio-13-octubre/) i una pàgina de [documents, òrgans i models de centre](/10693/02-documents-organs-models/) que recull el que sí que està penjat per continuar. El mòdul teòric llarg sobre sistemes educatius i organització, i el dossier d’elements d’anàlisi d’un centre de secundària (2019), són lectures de fons: se’n fa una síntesi a la segona pàgina, sense reproduir-los. No hi ha presentació pròpia de les sessions posteriors al 13 d’octubre.
+Hi ha apunts de la [sessió 1](/10693/01-sessio-13-octubre/), una pàgina de [documents, òrgans i models de centre](/10693/02-documents-organs-models/) i la de la [sessió 7](/10693/03-sessio-7-comissions/), que desenvolupa l’activitat 2: creació d’una comissió i planificació d’una millora. El mòdul teòric llarg sobre sistemes educatius i organització, i el dossier d’elements d’anàlisi d’un centre de secundària (2019), són lectures de fons: se’n fa una síntesi a la segona pàgina, sense reproduir-los. Les sessions intermèdies que no tenen presentació pròpia continuen recolzades en aquest mapa de documents.

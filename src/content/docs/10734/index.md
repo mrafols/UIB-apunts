@@ -7,21 +7,20 @@ sidebar:
   order: 0
 ---
 
-**Didàctica específica: metodologia i recursos**, especialitat de Tecnologia de Serveis. 5 crèdits. Les classes del 2026-27 comencen el **24 de novembre de 2026**. L’1 i el 15 de desembre, en aquesta franja, es fa Avaluació. La seqüència didàctica de la unitat del Classroom es lliura el **8 de febrer de 2027**, a les 23:58; la tasca s’obre l’1 de desembre. El detall és al [calendari d’entregues](/calendari-entregues/).
+**Didàctica específica: metodologia i recursos**, especialitat de Tecnologia de Serveis. 5 crèdits. Les classes del 2026-27 van començar el **24 de novembre de 2026**. L’1 i el 15 de desembre, en aquesta franja, es fa Avaluació. La seqüència didàctica de la unitat es lliura el **8 de febrer de 2027**, a les 23:58; la tasca s’obre l’1 de desembre. El detall és al [calendari d’entregues](/calendari-entregues/).
 
-A finals d’octubre de 2026 l’espai encara mostrava, sobretot, el material del curs 2025-26: normativa d’FP, principis metodològics, metodologies actives, aprenentatge cooperatiu, mètode del cas, seqüències, TIC, diversitat, portafolis i rúbriques. S’hi ha afegit una carpeta d’infografies d’estratègies del Govern de Canàries. Els pesos que segueixen són els d’una graella d’avaluació del material antic i poden canviar.
+La guia docent 2026-27 és el contracte del curs, a les tres seus. El professorat que la guia llista inclou, entre d’altres, Sofia Francisca Villatoro Moral, Eva Tarrés Dot, Maria Pilar Gutierrez Fernandez i Maria Esperança Ramis Gómez. Els materials de metodologia d’anys anteriors (principis, cooperació, cas, seqüències, TIC, infografies) continuen sent útils per estudiar les estratègies; els pesos oficials són els de la guia, desenvolupats a la [pàgina del curs](/10734/09-guia-2026-27/).
 
-El professorat que signa part dels materials de metodologia és, entre d’altres, Inmaculada Vilar i Eva Tarrés. No es pot donar per fet que siguin els docents de Menorca d’aquest curs.
+## Com s’avalua el 2026-27
 
-## Com es va avaluar el material disponible
+| Element | Pes | Recuperable |
+| --- | --- | --- |
+| Portafoli | 20 % | Sí, amb un 5 de nota de validació |
+| Activitats pràctiques presencials | 20 % | No; cal el 75 % d’assistència |
+| Exposicions orals i activitats escrites | 20 % | Sí, amb un 5 de nota de validació |
+| Treballs i projectes | 40 % | Sí, amb un 5 de nota de validació |
 
-Tres blocs, cadascun sobre 10. El pes de cada bloc a la nota final **no consta**.
-
-1. **Google Classroom**: temes, tasques de tipus diferents, materials i una rúbrica de cinc ítems.
-2. **Seqüència didàctica d’una unitat**: activitats en quatre fases, temps, agrupament, materials, avaluació; activitats desenvolupades; estratègies metodològiques diferents; recursos variats.
-3. **Presentació oral**: preparació, interès, veu, temps, actitud i llenguatge corporal.
-
-Una plantilla d’unitat posa com a *exemple* un 20 % d’oral, un 20 % de treball final i un 20 % de treball de grup. Això és un exemple de la plantilla, no el pes oficial de l’assignatura.
+Res no és millorable. Si no s’arriba al 75 % de les sessions pràctiques, o si un element amb nota de validació queda per sota de 5, no se supera l’assignatura: amb mitjana de 5 o més, la nota queda en 4,9. La presentació calcula el 75 % sobre 15 sessions de 30 hores: unes 11,5 sessions. El disseny metodològic de la programació entra al 40 %.
 
 ## Unitats d’estudi
 
@@ -35,6 +34,7 @@ El curs no està tallat en sessions datades. Les pàgines segueixen els blocs de
 6. [TIC, diversitat i avaluació](/10734/06-tic-diversitat-avaluacio/)
 7. [Normativa d’FP, amb un avís](/10734/07-normativa/)
 8. [Infografies d’estratègies metodològiques](/10734/08-infografies-estrategies/)
+9. [Guia 2026-27 i presentació del curs](/10734/09-guia-2026-27/)
 
 ## Buits
 
