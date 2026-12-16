@@ -487,11 +487,11 @@
     "id": "10694-quadern-10",
     "codi": "10694",
     "assignatura": "Interacció i convivència a l'aula",
-    "titol": "Quadern 10. Diari de sessió",
+    "titol": "Quadern d'Aprenentatge 10: Diari reflexiu sessió 8",
     "tipus": "entrega",
-    "data": "2026-12-14",
-    "hora": null,
-    "notes": "Diari Q10, sessió del 14 de desembre. El mateix dia s'obre la finestra del treball grupal de convivència.",
+    "data": "2026-12-21",
+    "hora": "17:00",
+    "notes": "Diari de la sessió del 14 de desembre. La finestra del treball grupal de convivència es va obrir aquell dia.",
     "enllac": null
   },
   {
@@ -523,7 +523,7 @@
     "titol": "Inscripció del TFM (defensa de març)",
     "tipus": "entrega",
     "data": "2026-12-16",
-    "hora": null,
+    "hora": "23:59",
     "notes": "Només per a l'alumnat de continuació; l'alumnat de nou ingrés no pot defensar al març. Finestra del 9 al 16 de desembre de 2026, per a la convocatòria de continuació. Dates de la jornada del 9/10; al Moodle del 30/10 encara no hi havia espai de TFM. Preferències de tutor al novembre, sense dia tancat.",
     "enllac": null
   },
@@ -558,6 +558,28 @@
     "data": "2026-12-18",
     "hora": null,
     "notes": "A Eivissa i Menorca. A Mallorca és l'11 de desembre.",
+    "enllac": null
+  },
+  {
+    "id": "10693-tasca-canvis-organitzatius",
+    "codi": "10693",
+    "assignatura": "Processos i contextos educatius",
+    "titol": "Tasca: exemple de dificultats pels canvis organitzatius",
+    "tipus": "entrega",
+    "data": "2026-12-18",
+    "hora": "23:59",
+    "notes": "Oberta des del 14 de desembre.",
+    "enllac": null
+  },
+  {
+    "id": "10693-tasca-estils-directius",
+    "codi": "10693",
+    "assignatura": "Processos i contextos educatius",
+    "titol": "Tasca: estils directius",
+    "tipus": "entrega",
+    "data": "2026-12-18",
+    "hora": "23:59",
+    "notes": "Oberta des del 14 de desembre a les 17:00.",
     "enllac": null
   },
   {
@@ -613,6 +635,17 @@
     "data": "2027-01-07",
     "hora": null,
     "notes": "Data anunciada. Encara no hi ha materials.",
+    "enllac": null
+  },
+  {
+    "id": "10693-microdiaris",
+    "codi": "10693",
+    "assignatura": "Processos i contextos educatius",
+    "titol": "Microdiaris",
+    "tipus": "entrega",
+    "data": "2027-01-10",
+    "hora": "23:59",
+    "notes": "La tasca s'obre el 21 de desembre.",
     "enllac": null
   },
   {
