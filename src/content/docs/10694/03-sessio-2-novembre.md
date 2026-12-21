@@ -16,6 +16,10 @@ Els acords educatius (articles 40 a 42) són un compromís escrit entre centre, 
 
 A classe es va comparar, amb suport d’intel·ligència artificial i contrast posterior amb la norma oficial, com altres comunitats regulen prevenció, mesures no sancionadores i suspensió d’assistència. El guany no és la llista de decrets aliens. És comprovar que la resposta balear no és l’única legal, i que una resposta generada per una màquina no es cita sense l’article.
 
+## Recursos preventius
+
+La presentació reuneix diverses formes de suport: alumnat ajudant, tutoria entre iguals i cibermentors poden facilitar acollida, escolta i suport entre companys. També cita la tutoria individualitzada, l’aula de convivència, els acords educatius, la mediació, les pràctiques restauratives i l’aprenentatge servei. L’educació emocional i la provenció busquen desenvolupar habilitats abans que un conflicte escali. La utilitat de cada recurs depèn de com s’organitzi i se’n faci el seguiment al centre.
+
 ## Registrar no és sancionar
 
 Al GestIB, el camí és Alumnat, sancions, amonestacions. S’hi fan constar la persona, el curs, el grup, la data, el lloc, la descripció dels fets, la valoració i les mesures. Hi ha dues vies. L’amonestació documenta una conducta menys greu i no exigeix la valoració de cap d’estudis. La sanció la proposa el docent i l’ha de valorar cap d’estudis. El programa permet seguir l’historial individual i les incidències per grup.

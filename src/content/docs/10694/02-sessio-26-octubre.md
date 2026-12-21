@@ -14,6 +14,16 @@ Per dins, el centre necessita un coordinador o coordinadora i una comissió de c
 
 Drets i deures es presenten com a parella. L’alumnat té dret a formació, igualtat, dignitat, avaluació objectiva, orientació i participació. Té el deure d’estudiar, respectar el professorat i els companys, contribuir a la convivència i cuidar els espais. La frase que resumeix la sessió: hi ha dret a una bona convivència i deure de construir-la. Un pla que només llista deures està coix.
 
+## Funcions de benestar i continguts del pla
+
+La presentació concreta que la coordinació de benestar promou la prevenció i l’educació emocional, dona suport al professorat i es coordina amb la comissió. També identifica situacions de risc, impulsa els protocols i la coordinació amb serveis externs, promou formació, segueix el clima escolar i ha de ser accessible a l’alumnat. Cal contrastar les funcions amb la normativa i l’organització vigents del centre.
+
+El pla de convivència parteix d’una diagnosi i d’objectius compartits. Recull actuacions preventives, procediments d’intervenció i les persones responsables, participació de l’alumnat i les famílies, indicadors de seguiment i protocols de suport. És útil revisar-lo periòdicament i no limitar-lo a un catàleg de sancions.
+
+## Dues formes de reforç
+
+El reforç positiu afegeix una conseqüència agradable per afavorir una conducta, com reconèixer una col·laboració respectuosa. El reforç negatiu cerca també augmentar una conducta, però retirant una situació desagradable: per exemple, reduir un control addicional quan el grup ja compleix els acords. No és sinònim de càstig, que pretén reduir una conducta.
+
 ## Càstig i expulsió, amb les seves llums curtes
 
 El càstig, en la definició de la sessió, és una conseqüència negativa aplicada després d’una conducta per reduir-ne la freqüència. El càstig positiu afegeix un estímul desagradable (una reprimenda). El negatiu en retira un d’agradable (l’esplai). Pot funcionar a curt termini i no ensenya què fer en lloc de la conducta. En excés, genera rebuig. La sessió recomana combinar-lo amb reforç de les conductes que sí que es volen.
