@@ -22,7 +22,7 @@ En el cas comentat, la petició de la víctima és concreta. Vol que s’aturin 
 
 ## Quina mida té, i per què no es pot esperar
 
-Les xifres que la sessió posa sobre la taula, preses de la UCM i posades al costat d’ANAR i de PISA, situen l’assetjament escolar al voltant del 6,2 % de l’alumnat i el ciberassetjament al voltant del 2,2 %. El pic no és quan el grup ja s’ha estabilitzat. És als 12-13 anys, a 1r d’ESO, quan coincideixen una etapa nova i un grup nou. ANAR hi afegeix una dada d’invisibilitat: més d’un terç de les víctimes triga més d’un any a demanar ajuda. Quan un adult se n’assabenta, el patiment sovint ja és llarg.
+La diapositiva visible situa una incidència destacada entre els 11 i els 14 anys i cita una estimació atribuïda a la Fundació ANAR. El PDF conté, però, una capa de text diferent de la imatge visible, amb altres xifres i referències. Per evitar barrejar fonts i períodes, cal consultar els estudis originals abans de citar cap percentatge. La detecció primerenca i l’escolta de l’alumnat continuen sent essencials, també perquè algunes víctimes poden trigar a demanar ajuda.
 
 La classe recorda casos amb ressò públic —Kira López a Barcelona, les bessones de Sallent i casos recents a les Illes— per treure el fenomen del registre de «broma de pati». El punt que cal quedar-se no és el relat de cada cas. És que l’abús crònic, sumat a l’aïllament dins el grup, fa pujar el risc d’ideació suïcida, i que les seqüeles es poden arrossegar fins ben entrada l’edat adulta. La conclusió operativa és de tutela: detectar d’hora dins el grup-classe és una mesura de protecció.
 
