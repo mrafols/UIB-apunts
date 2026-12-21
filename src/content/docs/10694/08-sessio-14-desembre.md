@@ -6,7 +6,7 @@ sidebar:
   order: 8
 ---
 
-La presentació del 14 de desembre agafa el vocabulari restauratiu del dia 9 i el posa davant d’un assetjament. El fil té sis trams: una reunió simulada, la mida del problema, tres maneres d’haver-lo estudiat, el protocol dels centres a les Illes, el ciberassetjament i dues eines per llegir el grup abans que el cas arribi per una denúncia. El quadern 10 en demana el diari reflexiu —al calendari, el de la sessió 8— per al 21 de desembre a les 17 h. Aquesta nota no substitueix el visionat ni cap informe de centre.
+La presentació del 14 de desembre agafa el vocabulari restauratiu del dia 9 i el posa davant d’un assetjament. El fil té sis trams: una reunió simulada, la mida del problema, tres maneres d’haver-lo estudiat, el protocol dels centres a les Illes, el ciberassetjament i dues eines per llegir el grup abans que el cas arribi per una denúncia. El quadern 10 en demana el diari reflexiu —al Moodle, el de la sessió 7— per al 21 de desembre a les 17 h. Aquesta nota no substitueix el visionat ni cap informe de centre.
 
 ## Una reunió que no comença pel càstig
 
