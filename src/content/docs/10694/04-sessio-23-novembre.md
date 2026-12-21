@@ -14,6 +14,10 @@ Als anys vint, Alfred Adler llegeix la conducta com una cerca de pertinença i d
 
 La frase de la sessió: posar límits és oferir una estructura clara, previsible i respectuosa que protegeix el dret a aprendre. No és control arbitrari ni permissivitat.
 
+## Els quatre estils de criança
+
+La diapositiva compara afecte i exigència: l’estil permissiu combina molt suport amb pocs límits; l’autoritatiu o democràtic combina afecte i límits clars; l’autoritari combina poc afecte i control elevat; i el negligent presenta poc suport i poc control. Les associacions que mostra la presentació descriuen tendències de grup, no determinen el desenvolupament de cada infant. El quart estil amplia la classificació original de Baumrind.
+
 ## El protocol de MacKenzie
 
 Cinc moviments, en aquest ordre.
