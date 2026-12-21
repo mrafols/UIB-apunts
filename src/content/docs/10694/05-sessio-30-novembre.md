@@ -39,6 +39,10 @@ L’errada es tracta com a ocasió: reconèixer-la, assumir-la, reconciliar la r
 
 MacKenzie i Nelsen no es presenten com a models incompatibles. L’un assegura el límit; l’altra desplaça l’èmfasi cap a la creença, la solució i la reparació. El quadern 8, diari d’aquesta sessió, venç el 7 de desembre a les 17 h.
 
+## Pràctica: transformar ordres en preguntes
+
+La darrera activitat proposa treballar per parelles situacions habituals, com l’ús del mòbil, els retards o les tensions en un treball de grup. Per a cada situació es formulen dues preguntes de curiositat que ajudin a entendre què ha passat i a cercar una alternativa. Per exemple, davant un retard reiterat es pot preguntar què dificulta arribar a temps i què ajudaria a preparar-se millor. La pregunta ha de mostrar interès i deixar espai a la resposta, sense amagar-hi una amenaça o un retret.
+
 ## Definicions
 
 **Posar a prova el límit.** Conducta amb què l’alumne comprova si l’adult farà el que ha anunciat. Es respon amb coherència, no amb un discurs més llarg.
