@@ -645,8 +645,8 @@
     "tipus": "entrega",
     "data": "2027-01-10",
     "hora": "23:59",
-    "notes": "La tasca s'obre el 21 de desembre.",
-    "enllac": null
+    "notes": "Tramès per qualificar el 22/12/2026 a les 09:07; sense qualificació.",
+    "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=268658"
   },
   {
     "id": "10751-sessio-14-gener",
@@ -1007,7 +1007,7 @@
     "titol": "Organigrama",
     "tipus": "entrega",
     "data": "2026-10-19",
-    "hora": null,
+    "hora": "17:00",
     "notes": null,
     "enllac": null
   },
@@ -1052,7 +1052,7 @@
     "tipus": "entrega",
     "data": "2026-12-28",
     "hora": "00:00",
-    "notes": "Termini segons el Moodle.",
+    "notes": "Tramès per qualificar el 22/12/2026 a les 09:13; sense qualificació.",
     "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=362311"
   },
   {
@@ -1063,7 +1063,7 @@
     "tipus": "entrega",
     "data": "2026-12-23",
     "hora": "23:59",
-    "notes": "Reflexió personal sobre els aprenentatges de l'assignatura. Termini segons el Moodle.",
+    "notes": "Reflexió personal sobre els aprenentatges. Tramès per qualificar el 21/12/2026, segons verificació de Director Master.",
     "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=362375"
   }
 ]
