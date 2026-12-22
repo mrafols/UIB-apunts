@@ -1043,5 +1043,16 @@
     "hora": "17:00",
     "notes": "De 17:00 a 19:00, presencial a l'Aula 3.",
     "enllac": null
+  },
+  {
+    "id": "10693-vaixell-organigrama-2",
+    "codi": "10693",
+    "assignatura": "Processos i contextos educatius",
+    "titol": "Tasca del vaixell i organigrama 2",
+    "tipus": "entrega",
+    "data": "2026-12-28",
+    "hora": "00:00",
+    "notes": "Termini segons el Moodle.",
+    "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=362311"
   }
 ]
