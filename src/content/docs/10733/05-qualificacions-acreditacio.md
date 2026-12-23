@@ -1,12 +1,12 @@
 ---
 draft: false
-title: Qualificacions professionals i acreditació
+title: "UT2. Qualificacions professionals i acreditació"
 description: Com es llegeix una qualificació, què és una unitat de competència i qui acredita l’experiència a les Illes.
 sidebar:
   order: 5
 ---
 
-Els documents nous de l’assignatura no obren encara les unitats de programació. Aprofundeixen l’arquitectura que l’[UT1](/10733/01-estructura-fp/) i la pàgina d’[accés](/10733/03-orientacio/) deixaven enunciada: el catàleg de qualificacions, i el procediment per acreditar el que una persona ja sap fer sense tenir el títol. Una programació de mòdul que no sap llegir aquesta arquitectura programa un temari, no un cicle.
+La UT2 desenvolupa dos temes que l’[UT1](/10733/01-estructura-fp/) i els [apunts d’accés](/10733/03-orientacio/) introdueixen: les qualificacions professionals i l’acreditació de competències adquirides amb l’experiència. Aquesta relació ajuda a identificar quines competències del títol es treballen en el mòdul que es vol programar.
 
 ## La qualificació no és un títol
 
