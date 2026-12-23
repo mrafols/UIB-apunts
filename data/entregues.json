@@ -613,7 +613,7 @@
     "data": "2026-12-28",
     "hora": "23:59",
     "notes": "Vídeo individual de 3 a 5 minuts. Termini actualitzat segons el Moodle.",
-    "enllac": null
+    "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=278486"
   },
   {
     "id": "10694-treball-grup",
@@ -624,7 +624,7 @@
     "data": "2026-12-24",
     "hora": "12:00",
     "notes": "Abans d'aquesta hora. Finestra del 14 al 24 de desembre. Grups de 4 a 6, centre real, nota mínima 5.",
-    "enllac": null
+    "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=278487"
   },
   {
     "id": "10751-sessio-7-gener",
@@ -701,7 +701,7 @@
     "data": "2027-02-08",
     "hora": "23:58",
     "notes": "La tasca s'obre l'1 de desembre de 2026.",
-    "enllac": "https://ad.uib.es/estudis2627/course/view.php?id=837"
+    "enllac": "https://ad.uib.es/estudis2627/mod/assign/view.php?id=59101"
   },
   {
     "id": "10692-recuperacio",

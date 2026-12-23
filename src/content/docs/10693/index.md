@@ -47,4 +47,8 @@ Les sessions es van anunciar els dilluns a les 17:10 h: 13, 19 i 26 d’octubre;
 
 ## On és el material
 
-Hi ha apunts de la [sessió 1](/10693/01-sessio-13-octubre/), una pàgina de [documents, òrgans i models de centre](/10693/02-documents-organs-models/) i la de la [sessió 7](/10693/03-sessio-7-comissions/), que desenvolupa l’activitat 2: creació d’una comissió i planificació d’una millora. El mòdul teòric llarg sobre sistemes educatius i organització, i el dossier d’elements d’anàlisi d’un centre de secundària (2019), són lectures de fons: se’n fa una síntesi a la segona pàgina, sense reproduir-los. Les sessions intermèdies que no tenen presentació pròpia continuen recolzades en aquest mapa de documents.
+- [Sessió 1. Presentació](/10693/01-sessio-13-octubre/)
+- [Documents, òrgans i models de centre](/10693/02-documents-organs-models/)
+- [Sessió 7. Comissions](/10693/03-sessio-7-comissions/)
+- [Sessió 8. El centre com a organització](/10693/04-sessio-8-organitzacio/)
+- [Sessió 9. Perfil docent i recapitulació](/10693/05-sessio-9-perfil-docent/)

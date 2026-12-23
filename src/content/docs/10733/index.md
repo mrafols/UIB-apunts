@@ -1,7 +1,7 @@
 ---
 draft: false
 title: "10733 Disseny i desenvolupament curricular"
-description: Didàctica específica de Tecnologia de Serveis. 5 crèdits. Guia 2026-27 i UT1 oberta.
+description: Didàctica específica de Tecnologia de Serveis. 5 crèdits. Guia i apunts de les unitats 1 a 4.
 sidebar:
   label: Presentació
   order: 0
@@ -30,12 +30,14 @@ L’assistència mínima a les sessions pràctiques és del **75 %**. Si no s’
 
 L’ús d’IA és moderat i només amb permís previ, declarant eina, finalitat i fragment. La tasca de presentacions del 20 d’octubre de 2026 constava lliurada.
 
-## Què està obert
+## Material a l’Aula Digital
 
-Al Moodle de finals d’octubre només l’**UT1** (estructura i organització de l’FP) estava oberta. El material posterior afegeix la lectura de les qualificacions professionals i el procediment d’acreditació, que són la base per programar, i no encara el dossier de les unitats de disseny. La guia no numera aquests blocs amb els noms UT2 a UT5: descriu currículum, programació, unitat, interdisciplinarietat i diversitat. L’activitat 3 de l’UT1 (recerca sobre un cicle formatiu) venç el **21 de desembre de 2026 a les 23:59**.
+Les unitats 1 a 4 tenen recursos accessibles. La unitat 5 ja figura al curs i encara no hi mostra material.
 
 1. [UT1. Estructura de l’FP](/10733/01-estructura-fp/)
 2. [Grau bàsic, mitjà i superior](/10733/02-graus/)
 3. [Orientació i accés](/10733/03-orientacio/)
-4. [UT2 a UT5, de programació, encara sense dossier](/10733/04-unitats-pendents/)
-5. [Qualificacions professionals i acreditació](/10733/05-qualificacions-acreditacio/)
+4. [UT2. Qualificacions professionals i acreditació](/10733/05-qualificacions-acreditacio/)
+5. [UT3. Anàlisi del currículum a l’FP](/10733/06-ut3-curriculum-fp/)
+6. [UT4. Programació didàctica anual](/10733/07-ut4-programacio-anual/)
+7. [UT5. Unitats de treball](/10733/04-unitats-pendents/)
